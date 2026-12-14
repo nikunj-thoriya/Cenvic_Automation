@@ -8,7 +8,7 @@ on:
   workflow_dispatch:
   schedule:
     # Runs daily at 3:30 AM UTC (9:00 AM IST / 10:30 AM CEST)
-    - cron: '30 3 * * *'
+#    - cron: '30 3 * * *'
 
 jobs:
   lint-and-typecheck:
