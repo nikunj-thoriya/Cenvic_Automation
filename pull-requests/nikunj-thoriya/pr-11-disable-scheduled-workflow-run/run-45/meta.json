@@ -1,0 +1,11 @@
+{
+  "title": "Disable scheduled workflow run",
+  "author": "nikunj-thoriya",
+  "kind": "PR #11",
+  "ref": "11/merge",
+  "sha": "b8ae04d130e21621112d0f6b84eff56b9d2c743d",
+  "result": "failure",
+  "run_number": "45",
+  "date": "2026-12-14T05:59:10Z",
+  "run_url": "https://github.com/nikunj-thoriya/Cenvic_Automation/actions/runs/49222133218"
+}
