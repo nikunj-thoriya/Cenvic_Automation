@@ -6,9 +6,9 @@ on:
   pull_request:
     branches: [main]
   workflow_dispatch:
-  schedule:
-    # Runs daily at 3:30 AM UTC (9:00 AM IST / 10:30 AM CEST)
-    - cron: '30 3 * * *'
+  # schedule:
+  #   # Runs daily at 3:30 AM UTC (9:00 AM IST / 10:30 AM CEST)
+  #   - cron: '30 3 * * *'
 
 jobs:
   lint-and-typecheck:
@@ -85,8 +85,8 @@ jobs:
           NAVIGATION_TIMEOUT=33000
           USER_USERNAME=${{ secrets.DEV_USER_USERNAME }}
           USER_PASSWORD=${{ secrets.DEV_USER_PASSWORD }}
-          NO_CAMPAIGN_USER_USERNAME=nik@yopmail.com
-          NO_CAMPAIGN_USER_PASSWORD=bq6Qk&lHbnT^
+          NO_CAMPAIGN_USER_USERNAME=${{ secrets.DEV_NO_CAMPAIGN_USER_USERNAME }}
+          NO_CAMPAIGN_USER_PASSWORD=${{ secrets.DEV_NO_CAMPAIGN_USER_PASSWORD }}
           YOPMAIL_URL=https://yopmail.com
           EOF
 
@@ -153,8 +153,8 @@ jobs:
           NAVIGATION_TIMEOUT=33000
           USER_USERNAME=${{ secrets.DEV_USER_USERNAME }}
           USER_PASSWORD=${{ secrets.DEV_USER_PASSWORD }}
-          NO_CAMPAIGN_USER_USERNAME=nik@yopmail.com
-          NO_CAMPAIGN_USER_PASSWORD=bq6Qk&lHbnT^
+          NO_CAMPAIGN_USER_USERNAME=${{ secrets.DEV_NO_CAMPAIGN_USER_USERNAME }}
+          NO_CAMPAIGN_USER_PASSWORD=${{ secrets.DEV_NO_CAMPAIGN_USER_PASSWORD }}
           YOPMAIL_URL=https://yopmail.com
           EOF
 
